@@ -1,12 +1,11 @@
 ---
-title: 5 - Examen Intra et Scripts
+title: 5 - Scripts
 slug: "5"
 draft: false
 ---
 
 ## Déroulement de la rencontre
 
-- **Examen 1**
 - Scripts
 - Exercices
 

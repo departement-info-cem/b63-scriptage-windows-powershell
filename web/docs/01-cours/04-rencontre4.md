@@ -1,28 +1,28 @@
 ---
-title: 4 - Examen formatif Intra
+title: 4 - Strings et fichiers CSV
 slug: "4"
 draft: false
 ---
 
 ## Déroulement de la rencontre
 
-- Aucun nouveau contenu de matière: cette rencontre est consacrée à l'examen formatif Intra.
-- Période de questions en classe sur les exercices des rencontres précédentes.
-- Période de questions en classe sur le [TP1](/tp/tp1).
-- Examen formatif réalisé sous la forme d'un Microsoft Forms envoyé via Teams.
-
+- Strings
+- Fichiers texte et CSV
+- TP1
 
 ## Exercices à réaliser
 
-- Reprenez les exercices des rencontres précédentes pour vous préparer:
-- [Exercice: Commandes, alias et objets](/exercices/cmdlets-objets)
-- [Exercice: Pipeline, tableaux, strings](/exercices/pipeline)
+Les exercices suivants sont à réaliser:
 - [Exercice: strings, CSV](/exercices/strings-csv)
-- Continuez le [TP1](/tp/tp1).
+
+Vous devez aussi commencer le [TP1](/tp/tp1).
 
 
 ## Ressources et documentation
 
-Le Microsoft Form de l'examen sera transmis sur Teams.
+Référez-vous aux rubriques suivantes dans la section Notions:
+- [Les chaînes de caractères](/notions/powershell/strings)
+- [Les fichiers CSV](/notions/scripts/fichiers#fichiers-csv)
 
-Les fichiers nécessaires seront déposés sur les postes de laboratoire et également sur Teams.
+
+La présentation PowerPoint est sur le Teams du cours, sous le canal Général > Fichiers > Supports de cours.

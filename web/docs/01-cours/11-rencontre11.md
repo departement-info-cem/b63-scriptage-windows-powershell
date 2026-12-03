@@ -1,5 +1,5 @@
 ---
-title: 11 - Évaluation finale
+title: 11 - Examen 3 (Évaluation finale)
 slug: "11"
 draft: false
 ---
@@ -11,7 +11,7 @@ import TabItem from '@theme/TabItem';
 
 <TabItem value="deroulement" label="👨‍🏫 Déroulement du cours">
 
-Cette séance est dédiée à l'évaluation finale. (30%)
+Cette séance est dédiée à l'évaluation finale. (25%-50%)
 
 </TabItem>
 

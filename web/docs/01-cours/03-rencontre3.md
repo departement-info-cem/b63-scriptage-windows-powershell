@@ -1,28 +1,31 @@
 ---
-title: 3 - Strings et fichiers CSV
+title: 3 - Suite du cours 2 et Examen 1
 slug: "3"
 draft: false
 ---
 
 ## Déroulement de la rencontre
 
-- Strings
-- Fichiers texte et CSV
-- TP1
+- Suite du cours 1
+- **Examen 1 (10%-20%)** 
 
 ## Exercices à réaliser
 
 Les exercices suivants sont à réaliser:
-- [Exercice: strings, CSV](/exercices/strings-csv)
+- [Exercice: Pipeline, tableaux, strings](/exercices/pipeline)
 
-Vous devez aussi commencer le [TP1](/tp/tp1).
-
+Le dernier exercice sur les regex est optionnel, mais recommandé si vous souhaitez aller plus loin.
 
 ## Ressources et documentation
 
 Référez-vous aux rubriques suivantes dans la section Notions:
+- [Les variables d'environnement](/notions/powershell/variables#variables-denvironnement)
+- [Les types de données](/notions/powershell/variables#types-de-donn%C3%A9es)
+- [Le pipeline](/notions/powershell/pipeline)
+- [Les opérateurs](/notions/powershell/operateurs)
+- [Les tableaux (arrays)](/notions/powershell/tableaux)
 - [Les chaînes de caractères](/notions/powershell/strings)
-- [Les fichiers CSV](/notions/scripts/fichiers#fichiers-csv)
+- [Les expressions régulières (regex)](/notions/powershell/strings#expressions-r%C3%A9guli%C3%A8res-regex)
 
 
 La présentation PowerPoint est sur le Teams du cours, sous le canal Général > Fichiers > Supports de cours.
